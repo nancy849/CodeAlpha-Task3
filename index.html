@@ -1,1 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nancy Chaubey | Portfolio</title>
 
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0d0d18;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #171729;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    color: #b78aff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b78aff;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.home h3 {
+    color: #b78aff;
+    font-size: 22px;
+}
+
+.home h1 {
+    font-size: 45px;
+    margin: 12px 0;
+}
+
+.home p {
+    color: #c6c6d5;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    background: #914cff;
+    color: white;
+    padding: 11px 22px;
+    border-radius: 7px;
+    text-decoration: none;
+    margin-top: 22px;
+}
+
+.btn:hover {
+    background: #7130d9;
+}
+
+h2 {
+    color: #b78aff;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.about p {
+    color: #d0d0dc;
+    max-width: 750px;
+}
+
+.skills-container, .project-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.card {
+    background: #19192b;
+    padding: 22px;
+    border-radius: 12px;
+    border: 1px solid #34344b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #b78aff;
+}
+
+.card h3 {
+    color: #c39bff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #c6c6d5;
+    font-size: 14px;
+}
+
+.card a {
+    color: #c39bff;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.education {
+    background: #141424;
+    border-left: 3px solid #914cff;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 650px;
+}
+
+.education p {
+    color: #c6c6d5;
+}
+
+.contact p {
+    color: #d0d0dc;
+    margin-bottom: 10px;
+}
+
+.contact a {
+    color: #c39bff;
+    text-decoration: none;
+}
+
+footer {
+    background: #171729;
+    padding: 22px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media(max-width:600px) {
+    header {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .home h1 {
+        font-size: 34px;
+    }
+
+    section {
+        padding: 50px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Nancy.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <h3>Hello, I'm</h3>
+    <h1>Nancy Chaubey</h1>
+    <h3>Web Development Learner</h3>
+    <p>
+        I am a BCA student passionate about web development
+        and programming. I enjoy learning new technologies
+        and creating useful websites.
+    </p>
+    <a href="#projects" class="btn">Explore My Projects</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        My name is Nancy Chaubey. I am pursuing BCA from
+        AKS University, Satna. I am interested in web
+        development and software technologies.
+        I have knowledge of HTML, CSS and JavaScript
+        and I am also learning Java.
+        My goal is to improve my technical skills
+        and build creative projects.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+        <div class="card"><h3>HTML</h3><p>Web page structure</p></div>
+        <div class="card"><h3>CSS</h3><p>Website styling and design</p></div>
+        <div class="card"><h3>JavaScript</h3><p>Basic web interactivity</p></div>
+        <div class="card"><h3>Java</h3><p>Programming fundamentals</p></div>
+        <div class="card"><h3>GitHub</h3><p>Code hosting and projects</p></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+
+        <div class="card">
+            <h3>SkillUp Landing Page</h3>
+            <p>A responsive landing page created using HTML and CSS.</p>
+            <a href="https://nancy849.github.io/OIBSIP/" target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A personal portfolio website using HTML and CSS.</p>
+            <a href="https://nancy849.github.io/OIBSIP/WebDev-L1-Portfolio/" target="_blank">View Project →</a>
+        </div>
+
+        <div class="card">
+            <h3>Temperature Converter</h3>
+            <p>A temperature conversion tool using HTML, CSS and JavaScript.</p>
+            <a href="https://nancy849.github.io/OIBSIP/WebDev-L1-TemperatureConverter/" target="_blank">View Project →</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="education">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>AKS University, Satna</p>
+        <p>Expected Graduation: 2027</p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in connecting or collaborating?</p>
+    <p>LinkedIn:
+        <a href="https://www.linkedin.com/in/nancy-chaubey-53103334b/" target="_blank">
+            Visit My LinkedIn
+        </a>
+    </p>
+    <p>GitHub:
+        <a href="https://github.com/nancy849" target="_blank">
+            Visit My GitHub
+        </a>
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Nancy Chaubey | Personal Portfolio</p>
+    <p>Designed with HTML, CSS and JavaScript</p>
+</footer>
+
+<script>
+const links = document.querySelectorAll("nav a");
+
+links.forEach(link => {
+    link.addEventListener("click", function() {
+        console.log("Navigating to " + link.textContent);
+    });
+});
+</script>
+
+</body>
+  </html>
